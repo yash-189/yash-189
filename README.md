@@ -44,3 +44,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,redux,tailwind,figma,nodejs,nestjs,postgres,mongodb,redis,vitest,docker,git,githubactions" alt="Tech Stack" />
 </p>
+
+- **Frontend & UI:** React, Next.js, React Native, TypeScript, TanStack Query, Redux Toolkit, Tailwind CSS, shadcn/ui, Framer Motion, Figma
+- **Backend & Data:** Node.js, NestJS, PostgreSQL, MongoDB, Redis
+- **Testing & DevOps:** Vitest, Testing Library, Biome, Docker, Git, GitHub Actions
