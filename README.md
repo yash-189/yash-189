@@ -1,53 +1,55 @@
-<h1 align="center">Hi 👋, I'm Yash</h1>
-
-<h3 align="center">Frontend Developer · React · Next.js · TypeScript · React Native</h3>
+<h1 align="center">Hi, I'm Yash Saini</h1>
 
 <p align="center">
-I enjoy building fast, clean and scalable web and mobile interfaces.<br/>
-I'm frontend-focused, with experience building cross-platform apps and working across the stack when a feature needs it.
+  <strong>Frontend Engineer</strong> · React · Next.js · TypeScript · React Native
+</p>
+
+<p align="center">
+  3+ years building production fintech and SaaS products: payment flows,
+  settlement and analytics dashboards, and real-time web apps.
+</p>
+
+<p align="center">
+  <a href="https://yash-portfolio-sage.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/yash-saini9/">LinkedIn</a> ·
+  <a href="mailto:yashsaini189@gmail.com">Email</a>
 </p>
 
 ---
 
-### 🙋 About me
+### What I do at work
 
-- 💻 Building web and cross-platform mobile applications
-- 🧩 Turning product ideas and designs into responsive, maintainable interfaces
-- 🔗 Connecting frontend experiences with APIs, data and backend services
-- 🏗️ Interested in architecture that keeps applications easy to scale and maintain
+- Own the frontend for fintech dashboards: transactions, settlements, analytics and admin tools
+- Designed a feature-based frontend architecture used across multiple production apps
+- Build secure, API-driven workflows: auth with token refresh, role-based access, payment flows
+- Work across the stack in NestJS (DDD/CQRS) when a feature needs it
 
-### 🎯 Focus areas
+### Featured work
 
-- Frontend architecture with feature-based modules, reusable components and custom hooks
-- Server state and data flows with React Query: caching, pagination and sync
-- Performance work like code splitting, lazy loading and render optimization
-- Turning complex workflows into clear, responsive interfaces
+| Project | What it shows | Links |
+| :--- | :--- | :--- |
+| **MerchantOS** | 12+ module e-commerce ERP · Next.js, TanStack Query, `httpOnly` cookie auth, role-based access, tested with Vitest + MSW + CI | [Live](https://merchant-os-jet.vercel.app) · [Code](https://github.com/yash-189/merchant-os) |
+| **Next.js Feature Architecture** | Production starter with enforced feature boundaries, token-refresh handling and GitHub Actions CI | [Code](https://github.com/yash-189/nextjs-feature-based-architecture) |
+| **Yatrik** | Travel and cab booking · Next.js, TypeScript, Zod, Razorpay | [Live](https://yatrik-seven.vercel.app) |
+| **EatsXpress** | Cross-platform food delivery app · React Native, Redux Toolkit, Firebase, Razorpay | [Code](https://github.com/yash-189/Eatsxpress) |
 
-### 🧑‍💻 How I work
+### How I build
 
-I care about readable code, consistent UI patterns and keeping the frontend easy to evolve.
+- **Architecture:** feature-based modules, typed reusable components, clear boundaries between features
+- **Data:** TanStack Query caching, filters saved in the URL, optimistic updates, server-side pagination
+- **Quality:** code splitting, Vitest + Testing Library, CI on every push
 
-I like working closely with design and backend to make sure features are well thought out from UI to implementation.
+### Stack
 
-### 🧰 Stack
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux Toolkit" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40"/>
-</p>
-
----
-
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
